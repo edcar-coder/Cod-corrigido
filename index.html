@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- O atributo 'defer' garante que o script só execute após o HTML ser lido -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Minha Lista de Tarefas</h1>
+        </header>
+
+        <main>
+            <!-- Formulário para adicionar novas tarefas -->
+            <form id="task-form" class="input-group">
+                <label for="task-input" class="sr-only">Nova Tarefa</label>
+                <input type="text" id="task-input" placeholder="Digite uma nova tarefa..." aria-label="Nova Tarefa">
+                <button type="submit">Adicionar</button>
+            </form>
+
+            <!-- Seção de tarefas pendentes -->
+            <section id="pending-tasks">
+                <h2>Tarefas Pendentes (<span id="pending-count">0</span>)</h2>
+                <ul id="task-list" class="task-list-container" aria-live="polite">
+                    <!-- As tarefas pendentes serão inseridas aqui pelo JavaScript -->
+                </ul>
+            </section>
+
+            <!-- Seção de tarefas concluídas -->
+            <section id="completed-tasks">
+                <h2>Tarefas Concluídas (<span id="completed-count">0</span>)</h2>
+                <ul id="completed-list" class="task-list-container" aria-live="polite">
+                    <!-- As tarefas concluídas serão inseridas aqui pelo JavaScript -->
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <button id="clear-all-btn" class="danger-btn">Limpar Todas as Tarefas</button>
+        </footer>
+    </div>
+
+</body>
+</html>
